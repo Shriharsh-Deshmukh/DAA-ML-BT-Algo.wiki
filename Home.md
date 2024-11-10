@@ -1,6 +1,6 @@
 #DAA-ML-BT-Algo
 
-## Design and Analysis of Algorithms
+## Design and Analysis of Algorithms:
 
 ### 1.Fibonacci Series
 **Title:** Calculate Fibonacci numbers (non-recursive and recursive) and analyze time and space complexity.  
@@ -60,7 +60,7 @@
 
 ---
 
-## Machine Learning
+## Machine Learning:
 
 ### 1.Uber Ride Price Prediction
 **Title:** Predict Uber ride prices based on location data.  
@@ -120,7 +120,7 @@
 
 ---
 
-## Blockchain Technology
+## Blockchain Technology:
 
 ### 1.Cryptocurrency Overview
 **Title:** Study and implement basic cryptocurrency concepts.  
